@@ -1,4 +1,3 @@
-
 <!-- =========================================================
      RADHIKA GARG | GITHUB PROFILE
      MIDNIGHT BLUE × ELECTRIC BLUE
