@@ -245,18 +245,6 @@ Worked on financial data automation and backend API development.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-<h2 align="center">09 / CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Radhikagarg20&bg_color=00000000&color=3B82F6&line=2563EB&point=60A5FA&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" />
-
-</div>
-
----
-
 <!-- CONNECT -->
 
 <h2 align="center">10 / LET'S CONNECT</h2>
