@@ -223,59 +223,6 @@ Worked on financial data automation and backend API development.
 
 ---
 
-<!-- ACHIEVEMENTS -->
-
-<h2 align="center">06 / ACHIEVEMENTS & RECOGNITION</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-<h2>🏆</h2>
-<b>National Finalist</b>
-<br/>
-MY Bharat Budget Quest 2026
-</td>
-<td align="center" width="33%">
-<h2>🥇</h2>
-<b>1st Rank</b>
-<br/>
-CSI National Contest
-</td>
-<td align="center" width="33%">
-<h2>🔥</h2>
-<b>160 Days</b>
-<br/>
-GeeksforGeeks Coding Streak
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/150%2B-PROBLEMS_SOLVED-2563EB?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-</div>
-
----
-
-<!-- CERTIFICATIONS -->
-
-<h2 align="center">07 / CERTIFICATIONS</h2>
-
-<div align="center">
-
-| Certification | Issuing Platform |
-|:---|:---|
-| Oracle Cloud Infrastructure — AI Foundations Associate | Oracle |
-| Google Cloud — Digital Leader Professional Certificate | Google Cloud |
-| API Fundamentals Expert | Postman |
-
-</div>
-
----
-
 <!-- GITHUB STATISTICS -->
 
 <h2 align="center">08 / GITHUB ANALYTICS</h2>
