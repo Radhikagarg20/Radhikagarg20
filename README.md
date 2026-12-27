@@ -27,8 +27,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Radhikagarg20&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
