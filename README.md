@@ -13,7 +13,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+software.;Building+full-stack+applications.;Exploring+AI%2C+automation+%26+intelligent+systems.;Learning%2C+building%2C+and+improving+every+day." />
 
-<br/><br/>
+<br/>
 
 <a href="https://radhikagarg20.github.io/Portfolio/">
 <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
