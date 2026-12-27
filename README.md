@@ -1,108 +1,165 @@
 
 <!-- =========================================================
-     RADHIKA GARG | GITHUB PROFILE
-     MIDNIGHT BLUE × ELECTRIC BLUE
+     RADHIKA GARG
+     PERSONAL DEVELOPER BRAND | GITHUB PROFILE
+     MIDNIGHT × ELECTRIC BLUE × FUTURISTIC
 ========================================================== -->
 
 <!-- ===================== HERO ===================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080F1F,45:142D50,100:2563EB&text=RADHIKA%20GARG&font=Orbitron&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%20%7C%20%20FULL%20STACK%20%20%7C%20%20AI%2FML&descSize=16&descAlignY=65&descColor=BBD8FF&stroke=60A5FA&strokeWidth=1&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=250&color=0:050816,35:101C38,70:163D72,100:2563EB&text=R%E2%96%B3DHIKA&font=Orbitron&fontSize=76&fontColor=FFFFFF&fontAlignY=39&desc=GARG%20%20%2F%2F%20%20SOFTWARE%20DEVELOPER%20%20%2F%2F%20%20AI%2FML&descSize=16&descAlignY=65&descColor=93C5FD&stroke=60A5FA&strokeWidth=2&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=680&lines=Turning+ideas+into+working+software.;Building+full-stack+applications.;Exploring+AI%2C+automation+%26+intelligent+systems.;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=720&lines=Hello%2C+I'm+Radhika+Garg.;Software+Developer+%7C+Full+Stack+%7C+AI%2FML.;Building+ideas+into+real-world+solutions.;Code.+Create.+Innovate.+Repeat." />
 
 <br/><br/>
 
 <a href="https://radhikagarg20.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/radhikagarg-">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:radhikagarg104@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Radhikagarg20&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=Radhikagarg20&style=for-the-badge&color=1D4ED8&label=PROFILE+VISITS"/>
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ===================== -->
+<!-- ===================== PERSONAL IDENTITY ===================== -->
 
-<h2 align="center">✦ &nbsp; BEHIND THE CODE &nbsp; ✦</h2>
+<div align="center">
 
-<img align="right" width="35%" src="https://media.tenor.com/IF2JdxzmyN4AAAAj/coding-girl.gif" alt="Girl working on a laptop"/>
+## ✦ THE PERSON BEHIND THE PIXELS ✦
 
-Hi, I'm **Radhika Garg** — a Computer Science postgraduate specializing in **Artificial Intelligence and Machine Learning**.
+</div>
 
-I enjoy building applications that solve practical problems, combining full-stack development, Python automation, backend APIs, and intelligent technologies.
+<table border="0">
+<tr>
+<td width="35%" align="center" valign="middle">
+
+<img src="./assets/radhika-profile.webp" width="240" alt="Radhika Garg - Software Developer"/>
+
+<br/>
+
+**RADHIKA GARG**
+
+<sub>Software Developer · AI/ML</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BUILDING-IDEAS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/THINKING-BEYOND-0F766E?style=flat-square"/>
+
+</td>
+
+<td width="65%" valign="middle">
+
+### Hey, I'm Radhika! 👋
+
+A Computer Science postgraduate specializing in **Artificial Intelligence and Machine Learning**, passionate about building practical software and exploring intelligent technologies.
+
+I enjoy working across the development stack — from designing responsive interfaces to developing backend APIs, automating workflows, and integrating AI-powered capabilities.
 
 I've contributed to an international open-source crisis management platform and worked on financial data automation at Bluestock Fintech.
 
-**A little about what I do:**
+**My development philosophy:**
 
-- 💻 Develop responsive frontend applications and backend solutions.
-- 🐍 Build Python automation and REST API integrations.
-- 🤖 Explore Generative AI and intelligent applications.
-- 🧩 Enjoy debugging, problem-solving, and writing maintainable code.
-- 🌱 Continuously learn, experiment, and build.
+> Don't just write code. Build something that makes a difference.
 
-<br clear="right"/>
+- 💻 Full-stack application development
+- 🐍 Python programming and automation
+- ⚛️ Frontend development and backend APIs
+- 🤖 Generative AI and intelligent applications
+- 🧩 Problem-solving and continuous learning
+
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ===================== SNAPSHOT ===================== -->
 
-<h2 align="center">✦ &nbsp; DEVELOPER SNAPSHOT &nbsp; ✦</h2>
-
 <div align="center">
 
-| Category | Details |
-|:---|:---|
-| 🎓 Education | MCA Graduate — AI/ML |
-| 📊 Academic Performance | 9.0 / 10 CGPA |
-| 💻 Development | Full Stack & Software Development |
-| 🧠 Interests | Generative AI, Automation, Backend Engineering |
-| 🐍 Languages | Python, Java, JavaScript, SQL |
-| ⚛️ Frontend | React.js, TypeScript, Tailwind CSS |
-| ⚙️ Backend | Node.js, Express.js, Flask |
-| 🗄️ Databases | MySQL, PostgreSQL, MongoDB |
-| 🌍 Based in | India |
+## ✦ DEVELOPER AT A GLANCE ✦
 
 </div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+**🎓 EDUCATION**
+
+MCA Graduate
+
+AI/ML · 9.0 CGPA
+
+</td>
+<td align="center" width="25%">
+
+**💻 DOMAIN**
+
+Software Development
+
+Full Stack
+
+</td>
+<td align="center" width="25%">
+
+**🧠 INTERESTS**
+
+Generative AI
+
+Automation
+
+</td>
+<td align="center" width="25%">
+
+**🌍 LOCATION**
+
+India
+
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ===================== PROJECTS ===================== -->
 
-<h2 align="center">✦ &nbsp; FEATURED PROJECTS &nbsp; ✦</h2>
+<div align="center">
 
-<p align="center">
-<i>Turning ideas into practical applications.</i>
-</p>
+## ✦ SELECTED WORK ✦
 
-<table width="100%">
+*Turning concepts into functional applications.*
+
+</div>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01 / AutoDoc AI</h3>
+### 01. AutoDoc AI
 
-<a href="https://github.com/Radhikagarg20/AutoDoc-Ai">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/AI-POWERED-7C3AED?style=flat-square"/>
 
-**AI-Powered Document Intelligence**
+**Document Intelligence & Analysis**
 
-A document analysis application that transforms lengthy documents into structured insights using the OpenAI API.
+An AI-powered document analysis application that transforms lengthy documents into structured insights using the OpenAI API.
 
-**Features**
+**Highlights**
 
 - Document summarization.
 - Keyword extraction.
@@ -110,25 +167,29 @@ A document analysis application that transforms lengthy documents into structure
 - Language detection.
 - Input validation.
 
-**Built with**
+**Tech Stack**
 
 `Python` `Flask` `OpenAI API` `JavaScript`
+
+<br/>
+
+<a href="https://github.com/Radhikagarg20/AutoDoc-Ai">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>02 / Property Spot</h3>
+### 02. Property Spot
 
-<a href="https://github.com/Radhikagarg20/Property_Spot_Booking">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/FULL_STACK-APPLICATION-0891B2?style=flat-square"/>
 
 **Real Estate Discovery & Booking**
 
 A responsive real estate platform designed to simplify property discovery and the booking experience.
 
-**Features**
+**Highlights**
 
 - Property listings.
 - Search functionality.
@@ -136,9 +197,15 @@ A responsive real estate platform designed to simplify property discovery and th
 - REST API integration.
 - Responsive interface.
 
-**Built with**
+**Tech Stack**
 
 `React.js` `Tailwind CSS` `REST APIs`
+
+<br/>
+
+<a href="https://github.com/Radhikagarg20/Property_Spot_Booking">
+<img src="https://img.shields.io/badge/VIEW_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -148,9 +215,13 @@ A responsive real estate platform designed to simplify property discovery and th
 
 <!-- ===================== EXPERIENCE ===================== -->
 
-<h2 align="center">✦ &nbsp; EXPERIENCE &nbsp; ✦</h2>
+<div align="center">
 
-### Frontend Engineer — HACK-CMP
+## ✦ PROFESSIONAL EXPERIENCE ✦
+
+</div>
+
+### ◈ Frontend Engineer — HACK-CMP
 
 <img src="https://img.shields.io/badge/OPEN_SOURCE-VOLUNTEER-2563EB?style=flat-square"/>
 
@@ -164,7 +235,9 @@ Contributed to an international crisis management platform through collaborative
 - Collaborated with a distributed international team.
 - Participated in testing, debugging, feedback, and code reviews.
 
-### Software Development Engineer Intern — Bluestock Fintech
+**Focus:** React-based frontend development · UI/UX · Scheduling Logic · Collaboration
+
+### ◈ Software Development Engineer Intern — Bluestock Fintech
 
 <img src="https://img.shields.io/badge/INTERNSHIP-COMPLETED-16A34A?style=flat-square"/>
 
@@ -177,50 +250,54 @@ Worked on financial data automation and backend API development.
 - Worked with PostgreSQL-backed IPO APIs and CRUD operations.
 - Automated **15+ company listing updates**.
 
+**Focus:** Python · REST APIs · PostgreSQL · Data Automation
+
 ---
 
 <!-- ===================== TECH STACK ===================== -->
 
-<h2 align="center">✦ &nbsp; TECHNOLOGY STACK &nbsp; ✦</h2>
+<div align="center">
 
-<p align="center">
-<i>Technologies I've worked with and explored.</i>
-</p>
+## ✦ MY TECHNOLOGY UNIVERSE ✦
 
-<h3 align="center">Programming Languages</h3>
+*The tools I use to turn ideas into reality.*
+
+</div>
+
+<h3 align="center">01 — Programming Languages</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css"/>
 </p>
 
-<h3 align="center">Frontend Development</h3>
+<h3 align="center">02 — Frontend Development</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=react,tailwind,html,css"/>
 </p>
 
-<h3 align="center">Backend & API Development</h3>
+<h3 align="center">03 — Backend & APIs</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,flask,postman"/>
 </p>
 
-<h3 align="center">Databases</h3>
+<h3 align="center">04 — Databases</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
 </p>
 
-<h3 align="center">AI & Intelligent Technologies</h3>
+<h3 align="center">05 — AI & Intelligent Technologies</h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROMPT_ENGINEERING-0F766E?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge"/>
 </p>
 
-<h3 align="center">Cloud & Developer Tools</h3>
+<h3 align="center">06 — Cloud & Developer Tools</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker,aws,azure"/>
@@ -228,15 +305,15 @@ Worked on financial data automation and backend API development.
 
 ---
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-
-<h2 align="center">✦ &nbsp; GITHUB ANALYTICS &nbsp; ✦</h2>
-
-<p align="center">
-<i>Consistency, contribution, and continuous improvement.</i>
-</p>
+<!-- ===================== GITHUB STATS ===================== -->
 
 <div align="center">
+
+## ✦ GITHUB ACTIVITY ✦
+
+*Every contribution is another step forward.*
+
+<br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Radhikagarg20&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true"/>
 
@@ -250,49 +327,49 @@ Worked on financial data automation and backend API development.
 
 ---
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-
-<h2 align="center">✦ &nbsp; CONTRIBUTION JOURNEY &nbsp; ✦</h2>
+<!-- ===================== CONTRIBUTIONS ===================== -->
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Radhikagarg20&bg_color=00000000&color=3B82F6&line=2563EB&point=60A5FA&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph"/>
+## ✦ THE CONTRIBUTION JOURNEY ✦
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Radhikagarg20&bg_color=00000000&color=60A5FA&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Building%20One%20Commit%20At%20A%20Time"/>
 
 </div>
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
-
-<h2 align="center">✦ &nbsp; LET'S CONNECT &nbsp; ✦</h2>
+<!-- ===================== CONTACT ===================== -->
 
 <div align="center">
 
-### Let's create something meaningful.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=130&color=0:080F1F,50:142D50,100:2563EB&text=LET'S%20BUILD%20SOMETHING&font=Orbitron&fontSize=27&fontColor=FFFFFF&fontAlignY=40&desc=Ideas%20%7C%20Innovation%20%7C%20Collaboration&descSize=14&descAlignY=68&descColor=BBD8FF"/>
 
-Interested in connecting with developers, collaborating on interesting projects, and exploring opportunities in software development and AI/ML.
+<br/><br/>
+
+**Open to Software Development · Full Stack · Backend · AI/ML opportunities**
 
 <br/>
 
 <a href="https://radhikagarg20.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/radhikagarg-">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:radhikagarg104@gmail.com">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Thanks for stopping by!**
+<sub>Designed with curiosity. Developed with purpose. Powered by persistence.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080F1F&height=120&section=footer"/>
+<br/><br/>
 
-<sub>Curiosity drives innovation. Consistency creates impact.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080F1F&height=110&section=footer"/>
 
 </div>
 
