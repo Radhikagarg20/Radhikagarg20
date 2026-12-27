@@ -225,10 +225,6 @@ Worked on financial data automation and backend API development.
 
 <h2 align="center">08 / GITHUB ANALYTICS</h2>
 
-<p align="center">
-<i>A snapshot of my development activity.</i>
-</p>
-
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Radhikagarg20&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" />
