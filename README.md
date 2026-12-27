@@ -277,7 +277,7 @@ Interested in connecting with developers, collaborating on interesting projects!
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080F1F&height=120&section=footer"/>
 
-<sub>Curiosity drives innovation. Consistency creates impact.</sub>
+<sub>Designed with curiosity, built with code. © Radhika Garg</sub>
 
 </div>
 
