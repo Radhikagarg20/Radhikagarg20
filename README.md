@@ -1,4 +1,3 @@
-
 <!-- =========================================================
      RADHIKA GARG | GITHUB PROFILE README
      Theme: Midnight Blue • Electric Blue • Developer Identity
@@ -29,7 +28,7 @@
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
+<br/><br/>
 
 </div>
 
@@ -37,7 +36,7 @@
 
 <!-- ABOUT -->
 
-<h2 align="center">01 / THE DEVELOPER BEHIND THE CODE</h2>
+<h2 align="center">THE DEVELOPER BEHIND THE CODE</h2>
 
 <img align="right" width="34%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
@@ -60,7 +59,7 @@ My experience includes contributing to an international open-source crisis manag
 
 <!-- QUICK FACTS -->
 
-<h2 align="center">02 / DEVELOPER SNAPSHOT</h2>
+<h2 align="center">DEVELOPER SNAPSHOT</h2>
 
 <div align="center">
 
@@ -82,7 +81,7 @@ My experience includes contributing to an international open-source crisis manag
 
 <!-- PROJECTS -->
 
-<h2 align="center">03 / SELECTED PROJECTS</h2>
+<h2 align="center">SELECTED PROJECTS</h2>
 
 <p align="center">
 <i>Ideas are interesting. Working solutions are better.</i>
@@ -145,7 +144,7 @@ A responsive property platform designed to simplify property discovery and the b
 
 <!-- EXPERIENCE -->
 
-<h2 align="center">04 / PROFESSIONAL EXPERIENCE</h2>
+<h2 align="center">PROFESSIONAL EXPERIENCE</h2>
 
 ### Frontend Engineer — HACK-CMP
 
@@ -174,7 +173,7 @@ Worked on financial data automation and backend API development.
 
 <!-- TECH STACK -->
 
-<h2 align="center">05 / TECHNOLOGY STACK</h2>
+<h2 align="center">TECHNOLOGY STACK</h2>
 
 <p align="center">
 <i>Tools and technologies I've worked with or explored.</i>
@@ -223,7 +222,7 @@ Worked on financial data automation and backend API development.
 
 <!-- GITHUB STATISTICS -->
 
-<h2 align="center">08 / GITHUB ANALYTICS</h2>
+<h2 align="center">GITHUB ANALYTICS</h2>
 
 <div align="center">
 
@@ -241,7 +240,7 @@ Worked on financial data automation and backend API development.
 
 <!-- CONNECT -->
 
-<h2 align="center">10 / LET'S CONNECT</h2>
+<h2 align="center">LET'S CONNECT</h2>
 
 <div align="center">
 
